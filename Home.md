@@ -6,4 +6,4 @@ Docker Hub: https://hub.docker.com/r/tiryoh/ros/
 
 * ~~[Kinetic Kame](kinetic)~~ deprecated
 * [Melodic Morenia](melodic)
-* [noetic ninjemys](noetic)
+* [Noetic Ninjemys](noetic)
