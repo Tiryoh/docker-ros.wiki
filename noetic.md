@@ -8,6 +8,11 @@ Build Log
 ## [`noetic`](https://github.com/Tiryoh/docker-ros/blob/master/noetic/Dockerfile)
 
 <!-- add noetic msg after this line -->
+* `914b638d51e0`
+    * uploaded on 2022-07-10T03:24+00:00
+        * https://github.com/Tiryoh/docker-ros/runs/7267771835?check_suite_focus=true
+    * snapshot
+        * [`noetic-20220710T0250`](https://hub.docker.com/r/tiryoh/ros/tags?page=1&name=noetic-20220710T0250)
 * `9a26b9ba7408`
     * uploaded on 2022-07-03T03:22+00:00
         * https://github.com/Tiryoh/docker-ros/runs/7165953690?check_suite_focus=true
