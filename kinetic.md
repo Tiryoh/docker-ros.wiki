@@ -8,6 +8,11 @@ Build Log
 ## [`kinetic`](https://github.com/Tiryoh/docker-ros/blob/master/kinetic/Dockerfile)
 
 <!-- add kinetic msg after this line -->
+* `ff765d048764`
+    * uploaded on 2022-11-06T03:11+00:00
+        * https://github.com/Tiryoh/docker-ros/actions/runs/3402611625/jobs/5658551879
+    * snapshot
+        * [`kinetic-20221106T0244`](https://hub.docker.com/r/tiryoh/ros/tags?page=1&name=kinetic-20221106T0244)
 * `40cd57b5406e`
     * uploaded on 2022-10-30T03:21+00:00
         * https://github.com/Tiryoh/docker-ros/actions/runs/3353844440/jobs/5556955309
