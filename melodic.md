@@ -8,6 +8,13 @@ Build Log
 ## [`melodic`](https://github.com/Tiryoh/docker-ros/blob/master/melodic/Dockerfile)
 
 <!-- add melodic msg after this line -->
+* `6d6504efe745`
+    * uploaded on 2025-06-08T04:47+00:00
+        * https://github.com/Tiryoh/docker-ros/actions/runs/15514778185/job/43680315055
+    * snapshot
+        * [`melodic-20250608T0
+melodic-20250608T0`](https://hub.docker.com/r/tiryoh/ros/tags?page=1&name=melodic-20250608T0
+melodic-20250608T0)
 * `8ed99bb1bab1`
     * uploaded on 2025-06-01T04:52+00:00
         * https://github.com/Tiryoh/docker-ros/actions/runs/15370960220/job/43250035371
